@@ -1,0 +1,125 @@
+.career-section{
+    min-height: 100vh;
+    padding: 100px 0;
+}
+
+.career-section h1{
+    margin-top: 50px;
+    text-align: center;
+} 
+
+.career-section p{
+    text-align: center;
+    margin: 50px auto;
+    width: 75%;
+}
+
+.career-section-content-form{
+    margin: 20px 0;
+    padding: 25px;
+    border: 3px solid #fbb310;
+    border-right: none;
+    border-left: none;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.25);
+}
+
+.career-section-content-form input[type=text],
+.career-section-content-form input[type=email],
+textarea{
+    border: 1px solid lightgray;
+    width: 100%;
+    margin-bottom: 25px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.career-section-content-form label{
+    margin-bottom: 5px;
+}
+
+.career-section-content-form input[type=text]:focus,
+.career-section-content-form input[type=email]:focus,
+textarea:focus{
+    border: 1px solid #fbb310;
+}
+
+.career-section-content-form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+/* ============================================ */
+
+.upload-file-btn{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin: 25px 0;
+}
+
+.upload-file-btn .upload-file-label{
+    border: 2px solid #fbb310;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    border-bottom-left-radius: 10px;
+    border-top-right-radius: 10px;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.upload-file-btn .upload-file-label:hover{
+    background-color: #fbb310;
+    color: white;
+    transition: .3s all ease-in-out;
+}
+
+.upload-file-btn .upload-file-label,
+.upload-file-btn .upload-file-input{
+    width: 225px;
+}
+
+.upload-file-btn .upload-file-input{
+    border: 2px solid #fbb310;
+    border-radius: 5px;
+    cursor: pointer;
+    border-bottom-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.upload-file-btn .upload-file-input:hover{
+    background-color: #fbb310;
+    color: white;
+    transition: .3s all ease-in-out;
+}
+
+.upload-file-btn .upload-file-input::-webkit-file-upload-button{
+    color: white;
+    background-color: #fbb310;
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 0;
+    cursor: pointer;
+}
+
+.upload-file-btn .upload-file-input:hover::-webkit-file-upload-button{
+    color: black;
+    background-color: white;
+    transition: .3s all ease-in-out;
+}
+
+
+@media screen and (max-width:576px) {
+    .upload-file-btn{
+        flex-direction: column;
+    }
+
+    .upload-file-btn .upload-file-label{
+        margin-bottom: 25px;
+    }
+}

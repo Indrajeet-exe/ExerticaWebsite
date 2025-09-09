@@ -1,0 +1,64 @@
+/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    border: none;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+a{
+    text-decoration: none;
+}
+
+p,ul{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    overflow-x: hidden;
+    width: 100%;
+}
+
+.btn{
+    border-radius: 0;
+    margin: 10px;
+    text-transform: uppercase;
+    font-size: .9rem;
+    padding: 10px 25px;
+    letter-spacing: 2px;
+}
+
+.btn.blue{
+    background-color: #44c4e7;
+    color: white;
+}
+
+.btn.blue:hover{
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.25);
+    transition: .5s ease-in-out;
+}
+
+.btn.white{
+    background-color: white;
+    border: 1px solid lightgray;
+    color: black;
+}
+
+.btn.white:hover{
+    background-color: black;
+    border: 1px solid black;
+    color: white;
+    transition: .5s ease-in-out;
+}
+
+.card{
+    border: none;
+    border-radius: 0;
+}

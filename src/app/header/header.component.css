@@ -1,0 +1,119 @@
+/* .navbar{
+    position: relative;
+} */
+
+.navbar-nav {
+    margin-left: auto;
+}
+
+.nav-link {
+    font-weight: 500;
+    font-size: 1rem;
+    margin: 0 10px;
+    text-transform: uppercase;
+    color: #000000;
+    position: relative;
+}
+
+.nav-link::before {
+    content: '';
+    background-color: #44c4e7;
+    height: 2px;
+    width: 0px;
+    display: block;
+    position: absolute;
+    bottom: 10%;
+}
+
+.nav-link:hover {
+    color: #44c4e7;
+    transition: ease-in-out .5s all;
+}
+
+.nav-link:hover::before {
+    width: 25px;
+    transition: ease-in-out .5s all;
+}
+
+/* ========================================= */
+
+.menu-bar{
+    margin-right: 25px;
+}
+
+.menu-bar a{
+    color: #44c4e7;
+    font-size: 1.1rem;
+}
+
+.side-bar{
+    position: absolute;
+    background-color: #44c4e7;
+    width: 350px;
+    height: 100vh;
+    top: 0;
+    right: -350px;
+    z-index: 10;
+    transition: right .3s ease-in-out;
+    position: fixed;
+    overflow-y: scroll;
+}
+
+.side-bar ul{
+    padding: 20px;
+}
+
+.side-bar ul li{
+    margin: 10px;
+}
+
+.side-bar ul li a{
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.side-bar-first-ul li{
+    border: 2px solid white;
+    padding: 10px;
+}
+
+.side-bar-first-ul li:hover{
+    background-color: white;
+    transition: all .3s ease-in-out;
+}
+
+.side-bar-first-ul li:hover > a{
+    color: gray !important;
+    transition: all .3s ease-in-out;
+}
+
+.side-bar-first-ul li a{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+} 
+
+.close-side-bar{
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    margin-right: 25px;
+    margin-top: 25px;
+}
+
+.close-side-bar a{
+    font-size: 1.5rem;
+    color: white;
+}
+
+nav.scroll-nav{
+    background-color: white;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.25);
+}
+
+@media screen and (max-width:576px) {
+    .navbar-brand img{
+        width: 150px;
+    }
+}
